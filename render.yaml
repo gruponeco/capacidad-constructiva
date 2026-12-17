@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: capacidad-constructiva
+    runtime: node
+    plan: free
+    buildCommand: npm run data
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: "22"

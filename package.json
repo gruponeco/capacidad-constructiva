@@ -1,0 +1,1 @@
+{"name":"capacidad-constructiva-caba","version":"1.0.0","private":true,"scripts":{"data":"node build-data.js","start":"node server.js"},"engines":{"node":">=18"}}

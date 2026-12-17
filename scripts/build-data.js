@@ -1,8 +1,8 @@
 // Descarga el Código Urbanístico por parcela de BA Data y arma data/cur.json (SMP -> unidad de edificabilidad).
 // Si algo falla, avisa en el log y sigue (el servidor arranca igual, sin búsqueda automática de unidad).
 const fs = require('fs'), path = require('path'), { Readable } = require('stream');
-const { codigo, normSmp } = require('./unidades');
-const OUT = path.join(__dirname, 'data', 'cur.json');
+const { codigo, normSmp } = require('../unidades');
+const OUT = path.join(__dirname, '../data', 'cur.json');
 async function resolverUrl() {
   if (process.env.CUR_CSV_URL) return process.env.CUR_CSV_URL;
   const r = await fetch('https://data.buenosaires.gob.ar/api/3/action/package_show?id=codigo-urbanistico', { signal: AbortSignal.timeout(30000) });
